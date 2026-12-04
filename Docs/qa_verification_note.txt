@@ -1,0 +1,5 @@
+QA Verification Note
+Tester: Simeon Bob (QA / Second Reviewer)
+Branch: qa/verification-note
+Environment: Windows, .NET SDK, VS Code / CLI fresh clone build
+Summary: Built and ran the console application from a fresh clone without modifying C# source files. Verified menu navigation (options 1-9), student registration, room creation, room allocation, occupancy views, and error handling on duplicate/invalid inputs.
